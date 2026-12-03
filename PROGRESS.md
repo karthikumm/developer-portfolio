@@ -6,7 +6,7 @@
 
 ## HackerRank
 
-- Profile URL : https://www.hackerrank.com/profile/[your-username]
+- Profile URL : https://www.hackerrank.com/profile/karthikumm
 
 - Problems solved : 3 (Say Hello, Python If-Else, Arithmetic Operators)
 
@@ -16,7 +16,7 @@
 
 ## LeetCode
 
-- Profile URL : https://leetcode.com/u/[your-username]
+- Profile URL : https://leetcode.com/u/karthikumm
 
 - Easy attempted : 2 (Two Sum, Palindrome Number)
 
@@ -26,7 +26,7 @@
 
 ## freeCodeCamp
 
-- Profile URL : https://www.freecodecamp.org/[your-username]
+- Profile URL : https://www.freecodecamp.org/karthikumm
 
 - Current track : Responsive Web Design
 
