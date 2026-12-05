@@ -1,0 +1,27 @@
+total 12
+drwxr-x---   1 karthikumm karthikumm  512 Dec  5 04:19 .
+drwxr-xr-x   1 root       root        512 Dec  5 03:04 ..
+-rw-r--r--   1 karthikumm karthikumm  220 Dec  5 03:04 .bash_logout
+-rw-r--r--   1 karthikumm karthikumm 3771 Dec  5 03:04 .bashrc
+drwx------   1 karthikumm karthikumm  512 Dec  5 04:15 .local
+-rw-r--r--   1 karthikumm karthikumm  807 Dec  5 03:04 .profile
+-rw-r--r--   1 karthikumm karthikumm 1541 Dec  5 04:20 commands_output.txt
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         1  0.0  0.0   8952   324 ?        Ssl  03:48   0:00 /init
+root       184  0.0  0.0   8952   228 tty1     Ss   04:18   0:00 /init
+karthik+   185  0.0  0.0  13112  2260 tty1     S    04:18   0:00 -bash
+karthik+   247 50.0  0.0  15192  2688 tty1     R    04:22   0:00 ps aux
+karthik+   248 50.0  0.0  24336  4104 tty1     S    04:22   0:00 head -10
+Filesystem      Size  Used Avail Use% Mounted on
+rootfs          237G   67G  171G  28% /
+none            237G   67G  171G  28% /dev
+none            237G   67G  171G  28% /run
+none            237G   67G  171G  28% /run/lock
+none            237G   67G  171G  28% /run/shm
+none            237G   67G  171G  28% /run/user
+tmpfs           237G   67G  171G  28% /sys/fs/cgroup
+C:\             237G   67G  171G  28% /mnt/c
+D:\             931G   18G  914G   2% /mnt/d
+               total        used        free      shared  buff/cache   available
+Mem:           7.9Gi       4.9Gi       3.0Gi        17Mi       223Mi       3.0Gi
+Swap:           13Gi       377Mi        12Gi
