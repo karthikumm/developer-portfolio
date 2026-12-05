@@ -1,0 +1,25 @@
+========================================
+System Information Report
+Name: B. Teja Sai Karthik
+Roll Number: 26010110041
+Date: 5-12-2026
+========================================
+
+CPU Information:
+Intel(R) Core(TM) i3-7020U CPU @ 2.30GHz
+4
+
+Memory Information:
+Total Memory: 7.91 GB
+Used Memory: 5.75 GB
+
+Top 3 Processes by CPU Usage:
+
+ProcessName   Id        CPU
+-----------   --        ---
+brave       2804   891.5625
+brave       5948 586.953125
+brave       2324 465.203125
+
+
+Report generated successfully.
